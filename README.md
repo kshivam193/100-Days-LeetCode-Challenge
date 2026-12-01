@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0389-find-the-difference) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2032-two-out-of-three](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/2032-two-out-of-three) |
+| [0231-power-of-two](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0231-power-of-two) |
 ## Hash Table
 |  |
 | ------- |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1812-determine-color-of-a-chessboard-square](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
+| [0231-power-of-two](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0231-power-of-two) |
 ## Binary Search
 |  |
 | ------- |
@@ -489,4 +491,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0547-number-of-provinces) |
+## Recursion
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
