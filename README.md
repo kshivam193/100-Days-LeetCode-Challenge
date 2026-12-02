@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2032-two-out-of-three](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/2032-two-out-of-three) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/2022-convert-1d-array-into-2d-array) |
+| [0875-koko-eating-bananas](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0875-koko-eating-bananas) |
 ## Backtracking
 |  |
 | ------- |
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0069-sqrtx](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0069-sqrtx) |
 | [0367-valid-perfect-square](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0367-valid-perfect-square) |
+| [0875-koko-eating-bananas](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0875-koko-eating-bananas) |
 ## Sorting
 |  |
 | ------- |
