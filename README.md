@@ -336,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0112-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0543-diameter-of-binary-tree) |
 | [0101-symmetric-tree](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0101-symmetric-tree) |
+| [0094-binary-tree-inorder-traversal](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0094-binary-tree-inorder-traversal) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -346,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0543-diameter-of-binary-tree) |
 | [0101-symmetric-tree](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0101-symmetric-tree) |
 | [0547-number-of-provinces](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0547-number-of-provinces) |
+| [0094-binary-tree-inorder-traversal](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0094-binary-tree-inorder-traversal) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -364,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0112-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0543-diameter-of-binary-tree) |
 | [0101-symmetric-tree](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0101-symmetric-tree) |
+| [0094-binary-tree-inorder-traversal](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0094-binary-tree-inorder-traversal) |
 ## Matrix
 |  |
 | ------- |
@@ -389,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1021-remove-outermost-parentheses](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/1021-remove-outermost-parentheses) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [2000-reverse-prefix-of-word](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/2000-reverse-prefix-of-word) |
+| [0094-binary-tree-inorder-traversal](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0094-binary-tree-inorder-traversal) |
 ## Monotonic Stack
 |  |
 | ------- |
