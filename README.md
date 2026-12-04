@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2032-two-out-of-three](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/2032-two-out-of-three) |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
+| [0160-intersection-of-two-linked-lists](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0160-intersection-of-two-linked-lists) |
 ## Math
 |  |
 | ------- |
@@ -209,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0557-reverse-words-in-a-string-iii](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0557-reverse-words-in-a-string-iii) |
 | [1768-merge-strings-alternately](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/1768-merge-strings-alternately) |
 | [2000-reverse-prefix-of-word](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/2000-reverse-prefix-of-word) |
+| [0160-intersection-of-two-linked-lists](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0160-intersection-of-two-linked-lists) |
 ## String
 |  |
 | ------- |
@@ -501,4 +503,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0231-power-of-two) |
+## Linked List
+|  |
+| ------- |
+| [0160-intersection-of-two-linked-lists](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0160-intersection-of-two-linked-lists) |
 <!---LeetCode Topics End-->
