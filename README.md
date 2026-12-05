@@ -160,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1979-find-greatest-common-divisor-of-array](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [0231-power-of-two](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0231-power-of-two) |
+| [0292-nim-game](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0292-nim-game) |
 ## Binary Search
 |  |
 | ------- |
@@ -507,4 +508,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0160-intersection-of-two-linked-lists](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0160-intersection-of-two-linked-lists) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
