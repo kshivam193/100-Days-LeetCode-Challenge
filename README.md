@@ -212,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1768-merge-strings-alternately](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/1768-merge-strings-alternately) |
 | [2000-reverse-prefix-of-word](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/2000-reverse-prefix-of-word) |
 | [0160-intersection-of-two-linked-lists](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0160-intersection-of-two-linked-lists) |
+| [0392-is-subsequence](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0392-is-subsequence) |
 ## String
 |  |
 | ------- |
@@ -255,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2185-counting-words-with-a-given-prefix](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/2185-counting-words-with-a-given-prefix) |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/1812-determine-color-of-a-chessboard-square) |
+| [0392-is-subsequence](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0392-is-subsequence) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -292,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0120-triangle) |
 | [0931-minimum-falling-path-sum](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0931-minimum-falling-path-sum) |
 | [0741-cherry-pickup](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0741-cherry-pickup) |
+| [0392-is-subsequence](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0392-is-subsequence) |
 ## Queue
 |  |
 | ------- |
