@@ -173,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0069-sqrtx) |
 | [0367-valid-perfect-square](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0367-valid-perfect-square) |
 | [0875-koko-eating-bananas](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0875-koko-eating-bananas) |
+| [0278-first-bad-version](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0278-first-bad-version) |
 ## Sorting
 |  |
 | ------- |
@@ -539,4 +540,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
