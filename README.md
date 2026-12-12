@@ -162,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [0231-power-of-two](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0231-power-of-two) |
 | [0292-nim-game](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0292-nim-game) |
+| [0096-unique-binary-search-trees](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0096-unique-binary-search-trees) |
 ## Binary Search
 |  |
 | ------- |
@@ -299,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0931-minimum-falling-path-sum](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0931-minimum-falling-path-sum) |
 | [0741-cherry-pickup](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0741-cherry-pickup) |
 | [0392-is-subsequence](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0392-is-subsequence) |
+| [0096-unique-binary-search-trees](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0096-unique-binary-search-trees) |
 ## Queue
 |  |
 | ------- |
@@ -349,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0101-symmetric-tree) |
 | [0094-binary-tree-inorder-traversal](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0094-binary-tree-inorder-traversal) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0096-unique-binary-search-trees](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0096-unique-binary-search-trees) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -380,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0101-symmetric-tree) |
 | [0094-binary-tree-inorder-traversal](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0094-binary-tree-inorder-traversal) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0096-unique-binary-search-trees](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0096-unique-binary-search-trees) |
 ## Matrix
 |  |
 | ------- |
@@ -544,6 +548,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0096-unique-binary-search-trees](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0096-unique-binary-search-trees) |
 ## Interactive
 |  |
 | ------- |
