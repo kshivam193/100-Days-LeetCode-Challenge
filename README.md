@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2022-convert-1d-array-into-2d-array](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/2022-convert-1d-array-into-2d-array) |
 | [0875-koko-eating-bananas](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0875-koko-eating-bananas) |
 | [0215-kth-largest-element-in-an-array](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0215-kth-largest-element-in-an-array) |
+| [0079-word-search](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0079-word-search) |
 ## Backtracking
 |  |
 | ------- |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [2767-partition-string-into-minimum-beautiful-substrings](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/2767-partition-string-into-minimum-beautiful-substrings) |
 | [0022-generate-parentheses](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0022-generate-parentheses) |
+| [0079-word-search](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0079-word-search) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -261,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [0392-is-subsequence](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0392-is-subsequence) |
+| [0079-word-search](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0079-word-search) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -363,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0101-symmetric-tree) |
 | [0547-number-of-provinces](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0547-number-of-provinces) |
 | [0094-binary-tree-inorder-traversal](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0094-binary-tree-inorder-traversal) |
+| [0079-word-search](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0079-word-search) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -393,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0931-minimum-falling-path-sum](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0931-minimum-falling-path-sum) |
 | [0741-cherry-pickup](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0741-cherry-pickup) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/2022-convert-1d-array-into-2d-array) |
+| [0079-word-search](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0079-word-search) |
 ## Combinatorics
 |  |
 | ------- |
