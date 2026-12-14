@@ -219,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2000-reverse-prefix-of-word](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/2000-reverse-prefix-of-word) |
 | [0160-intersection-of-two-linked-lists](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0160-intersection-of-two-linked-lists) |
 | [0392-is-subsequence](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0392-is-subsequence) |
+| [0005-longest-palindromic-substring](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0005-longest-palindromic-substring) |
 ## String
 |  |
 | ------- |
@@ -264,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1812-determine-color-of-a-chessboard-square](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [0392-is-subsequence](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0392-is-subsequence) |
 | [0079-word-search](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0079-word-search) |
+| [0005-longest-palindromic-substring](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0005-longest-palindromic-substring) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -304,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0741-cherry-pickup](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0741-cherry-pickup) |
 | [0392-is-subsequence](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0392-is-subsequence) |
 | [0096-unique-binary-search-trees](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0096-unique-binary-search-trees) |
+| [0005-longest-palindromic-substring](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0005-longest-palindromic-substring) |
 ## Queue
 |  |
 | ------- |
@@ -562,4 +565,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0215-kth-largest-element-in-an-array) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
