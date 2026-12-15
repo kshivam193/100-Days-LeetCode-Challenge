@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0875-koko-eating-bananas) |
 | [0215-kth-largest-element-in-an-array](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0215-kth-largest-element-in-an-array) |
 | [0079-word-search](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0079-word-search) |
+| [0164-maximum-gap](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0164-maximum-gap) |
 ## Backtracking
 |  |
 | ------- |
@@ -198,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2231-largest-number-after-digit-swaps-by-parity](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
 | [0215-kth-largest-element-in-an-array](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0215-kth-largest-element-in-an-array) |
+| [0164-maximum-gap](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0164-maximum-gap) |
 ## Two Pointers
 |  |
 | ------- |
@@ -569,4 +571,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0005-longest-palindromic-substring) |
+## Bucket Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0164-maximum-gap) |
+## Radix Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0164-maximum-gap) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0164-maximum-gap) |
 <!---LeetCode Topics End-->
