@@ -166,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0231-power-of-two) |
 | [0292-nim-game](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0292-nim-game) |
 | [0096-unique-binary-search-trees](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0096-unique-binary-search-trees) |
+| [0365-water-and-jug-problem](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0365-water-and-jug-problem) |
 ## Binary Search
 |  |
 | ------- |
@@ -372,6 +373,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0547-number-of-provinces) |
 | [0094-binary-tree-inorder-traversal](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0094-binary-tree-inorder-traversal) |
 | [0079-word-search](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0079-word-search) |
+| [0365-water-and-jug-problem](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0365-water-and-jug-problem) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -381,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0112-path-sum) |
 | [0101-symmetric-tree](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0101-symmetric-tree) |
 | [0547-number-of-provinces](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0547-number-of-provinces) |
+| [0365-water-and-jug-problem](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0365-water-and-jug-problem) |
 ## Binary Tree
 |  |
 | ------- |
@@ -513,10 +516,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [0365-water-and-jug-problem](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0365-water-and-jug-problem) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [0365-water-and-jug-problem](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0365-water-and-jug-problem) |
 ## Union-Find
 |  |
 | ------- |
@@ -583,4 +588,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0164-maximum-gap) |
+## Bézout's Lemma
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0365-water-and-jug-problem) |
+## Extended Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0365-water-and-jug-problem) |
 <!---LeetCode Topics End-->
