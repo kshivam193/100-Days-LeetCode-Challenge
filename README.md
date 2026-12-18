@@ -134,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2032-two-out-of-three](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/2032-two-out-of-three) |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [0160-intersection-of-two-linked-lists](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0160-intersection-of-two-linked-lists) |
+| [0383-ransom-note](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0383-ransom-note) |
 ## Math
 |  |
 | ------- |
@@ -271,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0392-is-subsequence) |
 | [0079-word-search](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0079-word-search) |
 | [0005-longest-palindromic-substring](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0005-longest-palindromic-substring) |
+| [0383-ransom-note](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0383-ransom-note) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -327,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1748-sum-of-unique-elements](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/1748-sum-of-unique-elements) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
+| [0383-ransom-note](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0383-ransom-note) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
