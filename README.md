@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [0160-intersection-of-two-linked-lists](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0160-intersection-of-two-linked-lists) |
 | [0383-ransom-note](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0383-ransom-note) |
+| [0242-valid-anagram](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0242-valid-anagram) |
 ## Math
 |  |
 | ------- |
@@ -204,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2231-largest-number-after-digit-swaps-by-parity](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
 | [0215-kth-largest-element-in-an-array](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0215-kth-largest-element-in-an-array) |
 | [0164-maximum-gap](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0164-maximum-gap) |
+| [0242-valid-anagram](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0242-valid-anagram) |
 ## Two Pointers
 |  |
 | ------- |
@@ -273,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0079-word-search) |
 | [0005-longest-palindromic-substring](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0005-longest-palindromic-substring) |
 | [0383-ransom-note](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0383-ransom-note) |
+| [0242-valid-anagram](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0242-valid-anagram) |
 ## Divide and Conquer
 |  |
 | ------- |
