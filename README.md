@@ -172,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0096-unique-binary-search-trees](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0096-unique-binary-search-trees) |
 | [0365-water-and-jug-problem](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0365-water-and-jug-problem) |
 | [0371-sum-of-two-integers](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0371-sum-of-two-integers) |
+| [0258-add-digits](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0258-add-digits) |
 ## Binary Search
 |  |
 | ------- |
@@ -491,6 +492,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [1920-build-array-from-permutation](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/1920-build-array-from-permutation) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/2022-convert-1d-array-into-2d-array) |
+| [0258-add-digits](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0258-add-digits) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -521,6 +523,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [0258-add-digits](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0258-add-digits) |
 ## Euclidean Algorithm
 |  |
 | ------- |
