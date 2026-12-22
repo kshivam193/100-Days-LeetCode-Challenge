@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0231-power-of-two) |
 | [0371-sum-of-two-integers](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0371-sum-of-two-integers) |
 | [0476-number-complement](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0476-number-complement) |
+| [0342-power-of-four](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0342-power-of-four) |
 ## Hash Table
 |  |
 | ------- |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0365-water-and-jug-problem](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0365-water-and-jug-problem) |
 | [0371-sum-of-two-integers](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0371-sum-of-two-integers) |
 | [0258-add-digits](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0258-add-digits) |
+| [0342-power-of-four](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0342-power-of-four) |
 ## Binary Search
 |  |
 | ------- |
@@ -546,6 +548,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0231-power-of-two) |
+| [0342-power-of-four](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0342-power-of-four) |
 ## Linked List
 |  |
 | ------- |
