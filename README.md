@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0215-kth-largest-element-in-an-array) |
 | [0079-word-search](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0079-word-search) |
 | [0164-maximum-gap](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0164-maximum-gap) |
+| [0179-largest-number](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0179-largest-number) |
 ## Backtracking
 |  |
 | ------- |
@@ -210,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0215-kth-largest-element-in-an-array) |
 | [0164-maximum-gap](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0164-maximum-gap) |
 | [0242-valid-anagram](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0242-valid-anagram) |
+| [0179-largest-number](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0179-largest-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -280,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0005-longest-palindromic-substring) |
 | [0383-ransom-note](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0383-ransom-note) |
 | [0242-valid-anagram](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0242-valid-anagram) |
+| [0179-largest-number](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0179-largest-number) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -447,6 +450,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0011-container-with-most-water) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
+| [0179-largest-number](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0179-largest-number) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
