@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0022-generate-parentheses) |
 | [0079-word-search](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0079-word-search) |
 | [0077-combinations](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0077-combinations) |
+| [0257-binary-tree-paths](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0257-binary-tree-paths) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -284,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0383-ransom-note) |
 | [0242-valid-anagram](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0242-valid-anagram) |
 | [0179-largest-number](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0179-largest-number) |
+| [0257-binary-tree-paths](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0257-binary-tree-paths) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -377,6 +379,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0094-binary-tree-inorder-traversal) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0096-unique-binary-search-trees](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0096-unique-binary-search-trees) |
+| [0257-binary-tree-paths](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0257-binary-tree-paths) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -390,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0094-binary-tree-inorder-traversal) |
 | [0079-word-search](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0079-word-search) |
 | [0365-water-and-jug-problem](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0365-water-and-jug-problem) |
+| [0257-binary-tree-paths](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0257-binary-tree-paths) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -412,6 +416,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0094-binary-tree-inorder-traversal) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0096-unique-binary-search-trees](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0096-unique-binary-search-trees) |
+| [0257-binary-tree-paths](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0257-binary-tree-paths) |
 ## Matrix
 |  |
 | ------- |
