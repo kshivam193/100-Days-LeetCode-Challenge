@@ -564,6 +564,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0160-intersection-of-two-linked-lists](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0160-intersection-of-two-linked-lists) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0092-reverse-linked-list-ii](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0092-reverse-linked-list-ii) |
 ## Brainteaser
 |  |
 | ------- |
