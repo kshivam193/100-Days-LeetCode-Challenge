@@ -141,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0160-intersection-of-two-linked-lists) |
 | [0383-ransom-note](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0383-ransom-note) |
 | [0242-valid-anagram](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0242-valid-anagram) |
+| [0299-bulls-and-cows](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0299-bulls-and-cows) |
 ## Math
 |  |
 | ------- |
@@ -286,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0242-valid-anagram) |
 | [0179-largest-number](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0179-largest-number) |
 | [0257-binary-tree-paths](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0257-binary-tree-paths) |
+| [0299-bulls-and-cows](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0299-bulls-and-cows) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -343,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [0383-ransom-note](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0383-ransom-note) |
+| [0299-bulls-and-cows](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0299-bulls-and-cows) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
