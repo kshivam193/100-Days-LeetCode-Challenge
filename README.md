@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0383-ransom-note) |
 | [0242-valid-anagram](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0242-valid-anagram) |
 | [0299-bulls-and-cows](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0299-bulls-and-cows) |
+| [0398-random-pick-index](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0398-random-pick-index) |
 ## Math
 |  |
 | ------- |
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0371-sum-of-two-integers](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0371-sum-of-two-integers) |
 | [0258-add-digits](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0258-add-digits) |
 | [0342-power-of-four](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0342-power-of-four) |
+| [0398-random-pick-index](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0398-random-pick-index) |
 ## Binary Search
 |  |
 | ------- |
@@ -625,4 +627,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0365-water-and-jug-problem) |
+## Reservoir Sampling
+|  |
+| ------- |
+| [0398-random-pick-index](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0398-random-pick-index) |
+## Randomized
+|  |
+| ------- |
+| [0398-random-pick-index](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0398-random-pick-index) |
 <!---LeetCode Topics End-->
