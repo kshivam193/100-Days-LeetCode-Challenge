@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0079-word-search) |
 | [0164-maximum-gap](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0164-maximum-gap) |
 | [0179-largest-number](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0179-largest-number) |
+| [0494-target-sum](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0494-target-sum) |
 ## Backtracking
 |  |
 | ------- |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0079-word-search) |
 | [0077-combinations](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0077-combinations) |
 | [0257-binary-tree-paths](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0257-binary-tree-paths) |
+| [0494-target-sum](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0494-target-sum) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -331,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0392-is-subsequence) |
 | [0096-unique-binary-search-trees](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0096-unique-binary-search-trees) |
 | [0005-longest-palindromic-substring](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0005-longest-palindromic-substring) |
+| [0494-target-sum](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0494-target-sum) |
 ## Queue
 |  |
 | ------- |
@@ -635,4 +638,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0398-random-pick-index](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0398-random-pick-index) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
