@@ -183,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0258-add-digits) |
 | [0342-power-of-four](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0342-power-of-four) |
 | [0398-random-pick-index](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0398-random-pick-index) |
+| [0441-arranging-coins](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0441-arranging-coins) |
 ## Binary Search
 |  |
 | ------- |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0367-valid-perfect-square](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0367-valid-perfect-square) |
 | [0875-koko-eating-bananas](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0875-koko-eating-bananas) |
 | [0278-first-bad-version](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0278-first-bad-version) |
+| [0441-arranging-coins](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0441-arranging-coins) |
 ## Sorting
 |  |
 | ------- |
