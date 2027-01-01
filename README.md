@@ -390,6 +390,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0096-unique-binary-search-trees](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0096-unique-binary-search-trees) |
 | [0257-binary-tree-paths](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0257-binary-tree-paths) |
+| [0572-subtree-of-another-tree](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0572-subtree-of-another-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -404,6 +405,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0079-word-search) |
 | [0365-water-and-jug-problem](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0365-water-and-jug-problem) |
 | [0257-binary-tree-paths](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0257-binary-tree-paths) |
+| [0572-subtree-of-another-tree](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0572-subtree-of-another-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -427,6 +429,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0096-unique-binary-search-trees](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0096-unique-binary-search-trees) |
 | [0257-binary-tree-paths](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0257-binary-tree-paths) |
+| [0572-subtree-of-another-tree](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0572-subtree-of-another-tree) |
 ## Matrix
 |  |
 | ------- |
@@ -541,6 +544,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2185-counting-words-with-a-given-prefix](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/2185-counting-words-with-a-given-prefix) |
+| [0572-subtree-of-another-tree](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0572-subtree-of-another-tree) |
 ## Number Theory
 |  |
 | ------- |
@@ -648,4 +652,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0494-target-sum) |
+## Hash Function
+|  |
+| ------- |
+| [0572-subtree-of-another-tree](https://github.com/kshivam193/100-Days-LeetCode-Challenge/tree/master/0572-subtree-of-another-tree) |
 <!---LeetCode Topics End-->
